@@ -1,0 +1,2 @@
+# oxyvoyagemada.pro
+Madagascar tourism
